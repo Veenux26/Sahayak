@@ -1,0 +1,6 @@
+{
+  "name": "Sahayak",
+  "description": "Accessible Hindi and English daily companion with large buttons, voice search, emergency contact shortcuts, and family member assistance.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
